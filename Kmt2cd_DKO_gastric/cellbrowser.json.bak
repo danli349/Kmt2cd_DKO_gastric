@@ -1,0 +1,29 @@
+{
+  "name": "Kmt2cd_DKO_gastric",
+  "shortLabel": "Kmt2cd_DKO_gastric",
+  "exprMatrix": "exprMatrix.tsv.gz",
+  "meta": "meta.tsv",
+  "geneIdType": "auto",
+  "defColorField": "leiden_clusters",
+  "labelField": "leiden_clusters",
+  "enumFields": [
+    "leiden_clusters"
+  ],
+  "coords": [
+    {
+      "file": "/mnt/d/R/seurat/MLL3_4_2/cb_workspace/cellbrowser_raw_data/umap_coords.tsv",
+      "shortLabel": "UMAP"
+    }
+  ],
+  "markers": [
+    {
+      "file": "/mnt/d/R/seurat/MLL3_4_2/cb_workspace/cellbrowser_raw_data/markers.tsv",
+      "shortLabel": "Cluster Markers"
+    }
+  ],
+  "quickGenesFile": "quickGenes.tsv",
+  "colors": {
+    "leiden_clusters": "cellbrowser_raw_data/leiden_clusters_colors.tsv"
+  },
+  "inDir": "cellbrowser_raw_data"
+}

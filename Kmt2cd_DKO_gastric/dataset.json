@@ -1,0 +1,405 @@
+{
+  "fileVersions": {
+    "inMeta": {
+      "fname": "/mnt/d/R/seurat/MLL3_4_2/cb_workspace/cellbrowser_raw_data/meta.tsv",
+      "md5": "03669fbcfa",
+      "size": 1369265,
+      "mtime": "2026-12-07 17:20:45"
+    },
+    "colors:leiden_clusters": {
+      "fname": "/mnt/d/R/seurat/MLL3_4_2/cb_workspace/cellbrowser_raw_data/cellbrowser_raw_data/leiden_clusters_colors.tsv",
+      "md5": "8a4aba6409",
+      "size": 189,
+      "mtime": "2026-12-07 16:57:35"
+    },
+    "outMeta": {
+      "fname": "my_interactive_portal/Kmt2cd_DKO_gastric/meta.tsv",
+      "md5": "03669fbcfa",
+      "size": 1369265,
+      "mtime": "2026-12-07 17:20:48"
+    },
+    "inMatrix": {
+      "fname": "/mnt/d/R/seurat/MLL3_4_2/cb_workspace/cellbrowser_raw_data/exprMatrix.tsv.gz",
+      "md5": "a369900f3d",
+      "size": 744415400,
+      "mtime": "2026-12-07 17:14:26"
+    },
+    "exprMatrix": {
+      "fname": "my_interactive_portal/Kmt2cd_DKO_gastric/exprMatrix.json",
+      "md5": "bd3abeb311",
+      "size": 604197,
+      "mtime": "2026-12-07 17:24:13"
+    },
+    "outMatrix": {
+      "fname": "my_interactive_portal/Kmt2cd_DKO_gastric/exprMatrix.tsv.gz",
+      "md5": "a369900f3d",
+      "size": 744415400,
+      "mtime": "2026-12-07 17:20:56"
+    },
+    "conf": {
+      "fname": "/mnt/d/R/seurat/MLL3_4_2/cb_workspace/cellbrowser_raw_data/cellbrowser.conf",
+      "md5": "0c2e386b54",
+      "size": 1053,
+      "mtime": "2026-12-07 17:20:45"
+    }
+  },
+  "sampleCount": 47477,
+  "matrixWasFiltered": false,
+  "metaFields": [
+    {
+      "name": "cellId",
+      "label": "cellId",
+      "type": "uniqueString",
+      "maxSize": 18,
+      "diffValCount": 47477,
+      "md5": "2a7651fa8d"
+    },
+    {
+      "name": "leiden_clusters",
+      "label": "leiden_clusters",
+      "type": "enum",
+      "colors": [
+        "d60000",
+        "8c3bff",
+        "018700",
+        "00acc6",
+        "97ff00",
+        "ff7ed1",
+        "6b004f",
+        "ffa52f",
+        "573b00",
+        "005659",
+        "0000dd",
+        "00fdcf",
+        "a17569",
+        "bcb6ff",
+        "95b577",
+        "bf03b8",
+        "645474"
+      ],
+      "valCounts": [
+        [
+          "9",
+          9991
+        ],
+        [
+          "2",
+          7812
+        ],
+        [
+          "7",
+          6209
+        ],
+        [
+          "8",
+          4453
+        ],
+        [
+          "3",
+          4435
+        ],
+        [
+          "4",
+          3065
+        ],
+        [
+          "1",
+          2591
+        ],
+        [
+          "10",
+          2586
+        ],
+        [
+          "5",
+          2369
+        ],
+        [
+          "15",
+          1075
+        ],
+        [
+          "11",
+          690
+        ],
+        [
+          "12",
+          495
+        ],
+        [
+          "16",
+          472
+        ],
+        [
+          "17",
+          469
+        ],
+        [
+          "13",
+          408
+        ],
+        [
+          "6",
+          182
+        ],
+        [
+          "14",
+          175
+        ]
+      ],
+      "arrType": "Uint8",
+      "diffValCount": 17,
+      "md5": "833b100bdf"
+    },
+    {
+      "name": "sample",
+      "label": "sample",
+      "type": "enum",
+      "valCounts": [
+        [
+          "TCD",
+          15985
+        ],
+        [
+          "TP",
+          13723
+        ],
+        [
+          "TPCD",
+          11803
+        ],
+        [
+          "TY",
+          5966
+        ]
+      ],
+      "arrType": "Uint8",
+      "diffValCount": 4,
+      "md5": "d6151f9ea7"
+    },
+    {
+      "name": "replicate",
+      "label": "replicate",
+      "type": "enum",
+      "valCounts": [
+        [
+          "TCD_2",
+          7192
+        ],
+        [
+          "TP_2",
+          6983
+        ],
+        [
+          "TPCD_2",
+          5950
+        ],
+        [
+          "TPCD_1",
+          5853
+        ],
+        [
+          "TP_1",
+          5766
+        ],
+        [
+          "TCD_1",
+          5007
+        ],
+        [
+          "TY_2",
+          4145
+        ],
+        [
+          "TCD_3",
+          3786
+        ],
+        [
+          "TY_1",
+          1821
+        ],
+        [
+          "TP_3",
+          974
+        ]
+      ],
+      "arrType": "Uint8",
+      "diffValCount": 10,
+      "md5": "1b19db729f"
+    }
+  ],
+  "matrixArrType": "Float32",
+  "labelField": "leiden_clusters",
+  "coords": [
+    {
+      "name": "coords_0",
+      "shortLabel": "UMAP",
+      "md5": "03cd3b54dc",
+      "gzip": true,
+      "minX": -11.5600195,
+      "maxX": 16.059162,
+      "minY": -5.600567,
+      "maxY": 20.157417,
+      "type": "Float32",
+      "textFname": "UMAP.coords.tsv.gz",
+      "labelMd5": "d41d8cd98f"
+    }
+  ],
+  "hasFiles": [
+    "datasetDesc"
+  ],
+  "topMarkers": {
+    "9": [
+      "gene_name_EYFP"
+    ],
+    "2": [
+      "Agr2"
+    ],
+    "7": [
+      "Gkn2"
+    ],
+    "8": [
+      "Rps21"
+    ],
+    "3": [
+      "Tff1"
+    ],
+    "4": [
+      "Atp4a"
+    ],
+    "1": [
+      "Pla2g1b"
+    ],
+    "10": [
+      "Ctss"
+    ],
+    "5": [
+      "Chga"
+    ],
+    "15": [
+      "Sparc"
+    ],
+    "11": [
+      "Srgn"
+    ],
+    "12": [
+      "Cd74"
+    ],
+    "16": [
+      "Dcn"
+    ],
+    "17": [
+      "Igfbp7"
+    ],
+    "13": [
+      "Mcpt2"
+    ],
+    "6": [
+      "Lrmp"
+    ],
+    "14": [
+      "S100a9"
+    ]
+  },
+  "markers": [
+    {
+      "name": "markers_0",
+      "shortLabel": "Cluster Markers",
+      "clusterList": [
+        "9",
+        "2",
+        "7",
+        "8",
+        "3",
+        "4",
+        "1",
+        "10",
+        "5",
+        "15",
+        "11",
+        "12",
+        "16",
+        "17",
+        "13",
+        "6",
+        "14"
+      ]
+    }
+  ],
+  "quickGenes": [
+    [
+      "gene_name_EYFP",
+      "9"
+    ],
+    [
+      "Agr2",
+      "2"
+    ],
+    [
+      "Gkn2",
+      "7"
+    ],
+    [
+      "Rps21",
+      "8"
+    ],
+    [
+      "Tff1",
+      "3"
+    ],
+    [
+      "Atp4a",
+      "4"
+    ],
+    [
+      "Pla2g1b",
+      "1"
+    ],
+    [
+      "Ctss",
+      "10"
+    ],
+    [
+      "Chga",
+      "5"
+    ],
+    [
+      "Sparc",
+      "15"
+    ],
+    [
+      "Srgn",
+      "11"
+    ],
+    [
+      "Cd74",
+      "12"
+    ],
+    [
+      "Dcn",
+      "16"
+    ],
+    [
+      "Igfbp7",
+      "17"
+    ],
+    [
+      "Mcpt2",
+      "13"
+    ],
+    [
+      "Lrmp",
+      "6"
+    ],
+    [
+      "S100a9",
+      "14"
+    ]
+  ],
+  "shortLabel": "Kmt2cd_DKO_gastric",
+  "defColorField": "leiden_clusters",
+  "name": "Kmt2cd_DKO_gastric",
+  "firstBuildTime": "2026-12-07T12:24:20.261407",
+  "lastBuildTime": "2026-12-07T12:24:20.261418",
+  "md5": "b076317701"
+}
